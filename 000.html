@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ thống CLB - THPT Lương Thế Vinh</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: #f0f2f5; color: #333; }
+        .container { max-width: 1000px; margin: 30px auto; background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.1); }
+        
+        /* Header */
+        header { 
+            background: linear-gradient(135deg, #1a237e, #b71c1c); 
+            color: white; text-align: center; padding: 70px 20px; 
+        }
+        header h1 { margin: 0; font-size: 2.8rem; letter-spacing: 1px; }
+        header p { font-size: 1.2rem; opacity: 0.9; margin-top: 10px; }
+
+        section { padding: 40px; }
+        .intro { text-align: center; margin-bottom: 60px; font-size: 1.1rem; color: #555; border-bottom: 2px dashed #ddd; padding-bottom: 30px; }
+
+        /* Danh sách CLB */
+        .club { display: flex; gap: 40px; margin-bottom: 70px; align-items: center; }
+        .club:nth-child(even) { flex-direction: row-reverse; }
+        .img-box img { width: 100%; max-width: 450px; height: 300px; border-radius: 20px; object-fit: cover; box-shadow: 0 10px 20px rgba(0,0,0,0.15); }
+        
+        .info { flex: 1; }
+        .info h2 { color: #b71c1c; font-size: 1.8rem; margin-bottom: 15px; }
+        .info p { line-height: 1.8; text-align: justify; }
+        .details { margin-top: 15px; padding: 15px; background: #fff5f5; border-radius: 10px; border-left: 5px solid #b71c1c; }
+
+        /* Form đăng ký */
+        .registration-form { background: #f9f9f9; padding: 40px; border-radius: 15px; margin-top: 50px; border: 1px solid #ddd; }
+        .registration-form h2 { text-align: center; color: #1a237e; margin-bottom: 30px; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: bold; }
+        .form-group input, .form-group select, .form-group textarea { 
+            width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; box-sizing: border-box; font-size: 16px;
+        }
+        .btn-submit { 
+            background: #b71c1c; color: white; border: none; padding: 15px 30px; border-radius: 8px; 
+            font-size: 18px; font-weight: bold; cursor: pointer; width: 100%; transition: 0.3s;
+        }
+        .btn-submit:hover { background: #1a237e; }
+
+        footer { background: #1a237e; color: white; text-align: center; padding: 30px; margin-top: 40px; }
+        
+        @media (max-width: 768px) {
+            .club, .club:nth-child(even) { flex-direction: column; }
+            img { max-width: 100%; height: auto; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>CLB THPT LƯƠNG THẾ VINH</h1>
+        <p>Kiến tạo tương lai - Chắp cánh đam mê</p>
+    </header>
+
+    <section>
+        <div class="intro">
+            Hệ thống các câu lạc bộ tại trường THPT Lương Thế Vinh là nơi hội tụ của những học sinh năng động, sáng tạo. 
+            Hãy chọn cho mình một "ngôi nhà thứ hai" để phát triển tài năng của bạn nhé!
+        </div>
+
+        <div class="club">
+            <div class="img-box">
+                <img src="https://images.unsplash.com/photo-1592656094267-764a45160876?w=600" alt="Bóng chuyền">
+            </div>
+            <div class="info">
+                <h2>CLB Bóng Chuyền</h2>
+                <p>Nơi tập luyện những pha đập bóng đầy sức mạnh và tinh thần phối hợp đồng đội bền bỉ. CLB dành cho mọi trình độ từ người mới bắt đầu đến các vận động viên năng khiếu.</p>
+                <div class="details">
+                    <div><b>Lịch tập:</b> Chiều Thứ 2 - 4 - 6</div>
+                    <div><b>Địa điểm:</b> Sân vận động trung tâm</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="club">
+            <div class="img-box">
+                <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600" alt="Bóng đá">
+            </div>
+            <div class="info">
+                <h2>CLB Bóng Đá</h2>
+                <p>Đam mê trái bóng tròn không bao giờ hạ nhiệt. CLB chú trọng rèn luyện thể lực, kỹ thuật cá nhân và tư duy chiến thuật đỉnh cao, chuẩn bị cho các giải đấu liên trường.</p>
+                <div class="details">
+                    <div><b>Lịch tập:</b> Chiều Thứ 3 - 5 - 7</div>
+                    <div><b>Địa điểm:</b> Sân bóng đá mini</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="club">
+            <div class="img-box">
+                <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=600" alt="Âm nhạc">
+            </div>
+            <div class="info">
+                <h2>CLB Âm Nhạc & Nghệ Thuật</h2>
+                <p>Nơi các giọng ca và nhạc công cùng hòa nhịp. Chúng tôi tổ chức các buổi tập đàn, hát và chuẩn bị tiết mục cho các ngày lễ lớn như 20/11, bế giảng.</p>
+                <div class="details">
+                    <div><b>Lịch tập:</b> Sáng Chủ Nhật</div>
+                    <div><b>Địa điểm:</b> Phòng âm nhạc tầng 2</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="registration-form">
+            <h2>ĐĂNG KÝ THAM GIA</h2>
+            <form action="#">
+                <div class="form-group">
+                    <label>Họ và Tên:</label>
+                    <input type="text" placeholder="Ví dụ: Nguyễn Văn A" required>
+                </div>
+                <div class="form-group">
+                    <label>Lớp:</label>
+                    <input type="text" placeholder="Ví dụ: 10A1" required>
+                </div>
+                <div class="form-group">
+                    <label>Chọn Câu Lạc Bộ:</label>
+                    <select required>
+                        <option value="">-- Chọn CLB muốn tham gia --</option>
+                        <option value="bongchuyen">CLB Bóng Chuyền</option>
+                        <option value="bongda">CLB Bóng Đá</option>
+                        <option value="amnhac">CLB Âm Nhạc</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Lý do muốn tham gia:</label>
+                    <textarea rows="4" placeholder="Chia sẻ ngắn gọn đam mê của bạn..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">GỬI ĐƠN ĐĂNG KÝ</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p><b>TRƯỜNG THPT LƯƠNG THẾ VINH - QUẢNG TRỊ</b></p>
+        <p>© 2026 Trang thông tin Câu lạc bộ chính thức</p>
+    </footer>
+</div>
+
+</body>
+</html>
